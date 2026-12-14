@@ -223,3 +223,87 @@ ls -lah /mnt/ventoy
 **Remarque importante**
 
 *Tu peux également installer les paquets exFAT sur ton ancien BunsenLabs uniquement pour accéder au disque externe.*
+
+---
+
+Sous **BunsenLabs** Carbon, voici la méthode pour modifier l'ordre du Grub
+
+1. *Afficher les entrées actuelles de GRUB*
+
+Ouvre un terminal et exécute :
+
+```bash
+grep -E "^menuentry " /boot/grub/grub.cfg
+```
+
+Tu verras les différents systèmes détectés :
+
+- BunsenLabs Carbon
+    
+- Windows 10
+    
+- Windowsfx 10
+    
+
+2. *Modifier l'ordre de démarrage*
+
+Ouvre le fichier de configuration :
+
+```bash
+sudo nano /etc/default/grub
+```
+
+Repère cette ligne :
+
+```bash
+GRUB_DEFAULT=0
+```
+
+Les numéros commencent à zéro :
+
+|Valeur|Choix|
+|---|---|
+|`0`|Premier système|
+|`1`|Deuxième système|
+|`2`|Troisième système|
+
+Par exemple, pour démarrer Windowsfx par défaut, si c'est la troisième entrée :
+
+```bash
+GRUB_DEFAULT=2
+```
+
+Tu peux également régler le délai d'affichage du menu :
+
+```bash
+GRUB_TIMEOUT=10
+```
+
+Cela laisse 10 secondes pour choisir un système.
+
+3. *Enregistrer les modifications*
+
+Dans Nano :
+
+- `Ctrl + O` puis Entrée pour enregistrer.
+    
+- `Ctrl + X` pour quitter.
+    
+
+Puis exécute :
+
+```bash
+sudo update-grub
+```
+
+4. *Divers*
+
+Petite astuce : tu peux aussi utiliser le nom exact d'une entrée GRUB plutôt que son numéro, ce qui évite les erreurs si l'ordre change.
+
+Résultat de :
+
+```bash
+grep -E "^menuentry " /boot/grub/grub.cfg
+```
+
+
