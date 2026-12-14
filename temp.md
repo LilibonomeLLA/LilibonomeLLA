@@ -14,13 +14,16 @@ ps -eo comm,rss --sort=-rss | head -15
 ```
 ## Vérif disques
 Dans un terminal, exécute :
-bash
 
+```bash
 lsblk -o NAME,SIZE,MODEL,FSTYPE,MOUNTPOINT
 
-Tu devrais retrouver une présentation similaire à celle-ci :
-text
+```
 
+Tu devrais retrouver une présentation similaire à celle-ci :
+
+
+```text
 sda    120G  SH00R120GB
 ├─sda1 29.8G
 ├─sda5  3.6G
@@ -31,32 +34,39 @@ sda    120G  SH00R120GB
 sdb     28G  0M9AT00
 └─sdb1  28G
 
+```
+
 Les noms peuvent changer selon le démarrage, mais les modèles permettent de reconnaître les disques.
-2. Vérification complémentaire
 
-Exécute également :
-bash
+Vérification complémentaire
 
+
+```bash
 sudo fdisk -l
 
-Repère la ligne :
-text
+```
 
+Repère la ligne :
+
+```text
 Disk /dev/sda: 120 GiB
 
+```
+
 et vérifie qu'elle correspond bien au disque interne.
-3. Vérification automatique du modèle
 
-Tu peux aussi utiliser :
-bash
+Vérification automatique du modèle
 
+
+```bash
 udevadm info --query=property --name=/dev/sda | grep -E 'ID_MODEL=|ID_SERIAL='
+
+```
 
 Tu dois retrouver le modèle de ton disque interne.
 
 À retenir Dans ton cas, le disque interne est celui qui contient Windows 10, Windowsfx et BunsenLabs. Le disque Hitachi externe est celui de Ventoy.
 
-Mon conseil : envoie-moi le résultat de la première commande avant d'exécuter dd. Je confirmerai avec toi que /dev/sda est bien le bon disque.
 ---
 
 #### Test à vide
