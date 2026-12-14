@@ -175,3 +175,51 @@ sudo update-grub
 ```
 
 Elles devront être exécutées depuis le nouveau système installé, après vérification des partitions et de la détection des autres systèmes. La documentation Debian confirme cette méthode pour un démarrage BIOS classique.
+
+---
+
+##### Installer la prise en charge exFAT
+
+Depuis ton BunsenLabs Helium, ouvre un terminal et exécute :
+
+```bash
+sudo apt update
+```
+
+Puis :
+
+```bash
+sudo apt install exfat-fuse exfat-utils
+```
+
+Ces paquets fournissent la prise en charge exFAT sur Debian 9.
+
+###### Débrancher et rebrancher le disque
+
+Après installation :
+
+1. Débranche ton disque Hitachi.
+    
+2. Rebranche-le.
+    
+3. Essaie d'ouvrir la partition Ventoy dans ton gestionnaire de fichiers.
+    
+
+Si tout fonctionne, tu devrais pouvoir accéder à `/media/lajoielu/Ventoy`.
+
+###### Si le montage automatique échoue encore
+
+```bash
+sudo mkdir -p /mnt/ventoy
+sudo mount -t exfat /dev/sdb1 /mnt/ventoy
+```
+
+Puis vérifie :
+
+```bash
+ls -lah /mnt/ventoy
+```
+
+**Remarque importante**
+
+*Tu peux également installer les paquets exFAT sur ton ancien BunsenLabs uniquement pour accéder au disque externe.*
