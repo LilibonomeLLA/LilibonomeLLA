@@ -148,6 +148,12 @@ Cette commande sauvegarde les 512 premiers octets du disque, qui contiennent not
 sudo fdisk -l > ~/sauvegarde-grub/partitions.txt
 sudo blkid > ~/sauvegarde-grub/uuid.txt
 ```
+Sauvegarder également la table des partitions :
+
+```bash
+sudo sfdisk --dump /dev/sda > ~/sauvegarde-grub/partitions-sda.txt
+```
+
 
 #### Copier la sauvegarde sur ton disque externe
 
