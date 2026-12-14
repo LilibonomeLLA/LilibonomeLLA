@@ -12,6 +12,8 @@ grep -E 'MemTotal|MemAvailable|SwapTotal|SwapFree' /proc/meminfo
 ps -eo comm,rss --sort=-rss | head -15
 
 ```
+---
+
 ## Vérif disques
 Dans un terminal, exécute :
 
@@ -21,7 +23,6 @@ lsblk -o NAME,SIZE,MODEL,FSTYPE,MOUNTPOINT
 ```
 
 Tu devrais retrouver une présentation similaire à celle-ci :
-
 
 ```text
 sda    120G  SH00R120GB
@@ -39,7 +40,6 @@ sdb     28G  0M9AT00
 Les noms peuvent changer selon le démarrage, mais les modèles permettent de reconnaître les disques.
 
 Vérification complémentaire
-
 
 ```bash
 sudo fdisk -l
@@ -153,7 +153,6 @@ Sauvegarder également la table des partitions :
 ```bash
 sudo sfdisk --dump /dev/sda > ~/sauvegarde-grub/partitions-sda.txt
 ```
-
 
 #### Copier la sauvegarde sur ton disque externe
 
