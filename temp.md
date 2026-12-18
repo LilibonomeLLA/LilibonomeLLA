@@ -314,14 +314,14 @@ grep -E "^menuentry " /boot/grub/grub.cfg
 
 **LordOS** =>
 
-```bash
+```yaml
 free -m
                total       utilisé      libre     partagé tamp/cache   disponible
 Mem:            7586        1570        4775         390        1877        6016
 Échange:        3792           0        3792
 ```
 
-```bash
+```yaml
 free -h
                total       utilisé      libre     partagé tamp/cache   disponible
 Mem:           7,4Gi       1,5Gi       4,7Gi       382Mi       1,8Gi       5,9Gi
