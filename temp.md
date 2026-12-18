@@ -1,4 +1,9 @@
-##### Lignes de commande :
+
+##### Site identique à Pastebin :
+
+https://www.justsendtext.xyz/
+
+##### Mémo : lignes de commande :
 
 ```bash
 free -h
@@ -309,15 +314,15 @@ grep -E "^menuentry " /boot/grub/grub.cfg
 
 **LordOS** =>
 
-*free -m*
-```text
+```bash
+free -m
                total       utilisé      libre     partagé tamp/cache   disponible
 Mem:            7586        1570        4775         390        1877        6016
 Échange:        3792           0        3792
 ```
 
-*free -h*
-```text
+```bash
+free -h
                total       utilisé      libre     partagé tamp/cache   disponible
 Mem:           7,4Gi       1,5Gi       4,7Gi       382Mi       1,8Gi       5,9Gi
 Échange:       3,7Gi          0B       3,7Gi
