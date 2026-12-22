@@ -1,3 +1,38 @@
+### A voir ou écouter ###
+
+https://yakadata.com/podcast-les-pme-lia-histoires-vecues/
+https://smartlink.ausha.co/dans-l-ombre/13-claude-confession-d-une-ia
+
+### Mooc ###
+
+https://openclassrooms.edu/fr/courses/8762541-definissez-la-politique-de-securite-de-votre-entreprise/8940735-formulez-les-objectifs-de-securite-alignes-avec-la-strategie-de-l-entreprise
+
+https://lms.fun-mooc.fr/courses/course-v1:inria+41021+session01/
+
+Cours SCRUM & Agilité
+
+https://training.corporatemavericks.com/courses/Xp5WZaw8PwljMgOb/module/YJ5evQ20ywx68dKl/lesson/NxOpZowo8JzmjKqd
+
+https://coach-agile.com/2026/01/managers-fears-oser-regarder-en-face-les-peurs-du-manager/?utm_source=corporatemavericks&utm_medium=avent&utm_campaign=avent2026
+
+Calendrier de l'avent : https://corporatemavericks.com/calendrier-de-l-avent/?utm_source=sendfox&utm_medium=email&utm_campaign=nl_2026_12_retro&utm_content=calendrier
+
+
+### IA ###
+Compte Delos : https://app.delos.so/auth/sign-in?next=%2Fhome%2Fuser%2Fapp%2Fscribe%2Fid%2F165e5f86-b9e5-4cd4-9618-7086ae086f59
+
+Ready to use agents :
+https://app.mindstudio.ai/agents
+
+https://freellmplayground.com/
+
+
+Société : https://www.lamadeep.com/?lang=fr
+
+### Jeu > Embrouille moi si tu peux ###
+
+https://app.notion.com/p/Embrouille-moi-si-tu-peux-201bc47a1394807181dcdba79b72c6bb
+
 
 ##### Site identique à Pastebin :
 
